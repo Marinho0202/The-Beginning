@@ -1,0 +1,19 @@
+# Segredos: nunca vão para o GitHub
+.env
+.env.*
+!.env.example
+
+# Configurações locais do Claude Code (pessoais, não compartilhadas)
+.claude/settings.local.json
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependências e builds (ajuste conforme a stack do projeto)
+node_modules/
+dist/
+build/
+__pycache__/
