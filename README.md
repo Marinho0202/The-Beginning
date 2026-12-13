@@ -49,6 +49,10 @@ Regra de ouro: **não pular para o passo 8**. Se a spec está ambígua, o agente
 3. No Claude Code, rode `/novo-projeto`: ele faz perguntas e preenche a visão inicial.
 4. Siga o fluxo acima, um passo por vez, com um commit ao fim de cada passo.
 
+## Acompanhando no GitHub
+
+Pedidos entram por **formulários de issue** (nova funcionalidade, decisão técnica, problema) e o andamento aparece num **quadro Kanban** do GitHub Projects. Ao criar um projeto a partir do template, siga a configuração em [`docs/github.md`](docs/github.md): labels e quadro não são copiados automaticamente.
+
 ## Trocando de motor (modelo ou ferramenta)
 
 Tudo o que o agente precisa saber está em arquivos deste repositório, não dentro de uma ferramenta. Por isso dá para trocar de modelo ou de harness entre tarefas sem perder o contexto. Veja [`docs/motores.md`](docs/motores.md).

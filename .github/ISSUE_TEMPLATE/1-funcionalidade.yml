@@ -1,0 +1,71 @@
+name: "🌱 Nova funcionalidade"
+description: "Pedir uma funcionalidade nova. Vira uma spec antes de virar código."
+title: "[Funcionalidade] "
+labels: ["spec", "a-especificar"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Descreva **o que** você quer, não **como** fazer. A tecnologia é decidida depois, nos ADRs e no plano.
+        Este pedido será transformado em `specs/NNN-nome/spec.md` pela skill `criar-spec`.
+
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: "Em uma ou duas frases: o que esta funcionalidade permite fazer?"
+      placeholder: "Ex: Permitir que o cliente veja as flores disponíveis com preço e foto."
+    validations:
+      required: true
+
+  - type: input
+    id: usuarios
+    attributes:
+      label: Quem usa
+      description: "Quais tipos de usuário usam esta funcionalidade?"
+      placeholder: "Ex: Cliente, Funcionária da loja"
+    validations:
+      required: true
+
+  - type: textarea
+    id: regras
+    attributes:
+      label: Regras de negócio que você já conhece
+      description: "Uma regra por linha. Pode deixar incompleto: o agente vai perguntar o que faltar."
+      placeholder: |
+        - Produto sem estoque aparece como "indisponível"
+        - Preço sempre em reais, com duas casas decimais
+    validations:
+      required: false
+
+  - type: textarea
+    id: sucesso
+    attributes:
+      label: Como saber que ficou certo
+      description: "Situações concretas que você vai testar. Formato livre ou Dado / Quando / Então."
+      placeholder: |
+        Dado que existem 3 produtos cadastrados
+        Quando o cliente abre o catálogo
+        Então vê os 3 produtos com nome, foto e preço
+    validations:
+      required: true
+
+  - type: textarea
+    id: fora
+    attributes:
+      label: Fora do escopo
+      description: "O que esta funcionalidade NÃO faz (por enquanto)?"
+      placeholder: "Ex: Filtros por cor e ocasião ficam para depois."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: prioridade
+    attributes:
+      label: Prioridade
+      options:
+        - "Alta: bloqueia outras coisas"
+        - "Média: importante para esta versão"
+        - "Baixa: pode esperar"
+    validations:
+      required: true

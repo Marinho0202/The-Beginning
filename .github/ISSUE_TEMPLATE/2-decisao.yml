@@ -1,0 +1,46 @@
+name: "🧭 Decisão técnica (ADR)"
+description: "Registrar ou discutir uma escolha de tecnologia, arquitetura ou limite para o agente."
+title: "[Decisão] "
+labels: ["adr"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Uma issue por decisão. Depois de decidida, ela vira `docs/adr/NNNN-titulo.md` pela skill `criar-adr`.
+
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+      description: "Que situação ou problema exige esta decisão?"
+      placeholder: "Ex: Precisamos guardar pedidos, clientes e produtos, com relacionamentos entre eles."
+    validations:
+      required: true
+
+  - type: textarea
+    id: opcoes
+    attributes:
+      label: Opções consideradas
+      description: "Uma por linha, com prós e contras se souber."
+      placeholder: |
+        - PostgreSQL: relacional, gratuito, bem suportado
+        - Firebase: rápido de começar, mas dados relacionais ficam difíceis
+    validations:
+      required: true
+
+  - type: textarea
+    id: preferencia
+    attributes:
+      label: Preferência ou restrição
+      description: "Já tem uma opção preferida ou algo que precisa ser respeitado (custo, hospedagem, conhecimento)?"
+    validations:
+      required: false
+
+  - type: textarea
+    id: limites
+    attributes:
+      label: Limites para o agente
+      description: "O que o agente NÃO pode fazer depois desta decisão?"
+      placeholder: "Ex: Não adicionar outro banco de dados sem um novo ADR."
+    validations:
+      required: false

@@ -1,6 +1,7 @@
 # Spec NNN: <Nome da funcionalidade>
 
 - **Status**: Rascunho | Revisada | Aprovada | Implementada
+- **Origem**: <issue, ex: #12>
 - **Relacionada a**: <visão, sequências, ADRs>
 
 ## Objetivo

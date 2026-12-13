@@ -20,6 +20,11 @@ Se o código e a spec discordarem, a spec vence. Se a spec estiver ambígua ou i
 - Não troque tecnologias, bibliotecas ou estrutura de pastas sem um ADR novo aprovado.
 - Não apague nem reescreva specs ou ADRs sem pedido explícito.
 
+## Issues e Pull Requests
+- Pedidos chegam como issues (formulários em `.github/ISSUE_TEMPLATE/`). A issue é rascunho; a spec ou o ADR no repositório é o que vale.
+- Todo Pull Request menciona a issue que resolve: `Fecha #N`.
+- Peça confirmação antes de criar, comentar, rotular ou fechar issues.
+
 ## Segurança
 - Nunca leia, edite ou exiba arquivos `.env`. Use `.env.example` para saber quais variáveis existem.
 - Nunca escreva chaves, senhas ou tokens no código, em commits ou em mensagens.

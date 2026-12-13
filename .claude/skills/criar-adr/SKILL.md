@@ -10,7 +10,7 @@ Um ADR registra **uma** decisão: o contexto, o que foi decidido, as alternativa
 ## Passos
 
 1. Liste os ADRs existentes em `docs/adr/` e descubra o próximo número (`0001`, `0002`...).
-2. Confirme com o usuário a decisão, se ainda não estiver clara. Não decida sozinho.
+2. Se a decisão veio de uma issue (ex: "#7"), leia com `gh issue view 7` e use as opções listadas lá. Confirme com o usuário a decisão, se ainda não estiver clara. Não decida sozinho.
 3. Copie `templates/adr.md` para `docs/adr/NNNN-titulo-curto.md` (título em minúsculas, com hífens).
 4. Preencha todas as seções. Em **Alternativas**, inclua pelo menos uma opção descartada e o motivo.
 5. Status inicial: `Proposto`. Só mude para `Aceito` quando o usuário aprovar.

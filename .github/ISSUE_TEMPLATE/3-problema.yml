@@ -1,0 +1,42 @@
+name: "🐞 Problema"
+description: "Algo não funciona como a spec diz."
+title: "[Problema] "
+labels: ["bug"]
+body:
+  - type: input
+    id: spec
+    attributes:
+      label: Spec relacionada
+      description: "Qual spec e critério de aceite deveriam garantir este comportamento? Deixe em branco se não souber."
+      placeholder: "Ex: specs/001-catalogo, CA-02"
+    validations:
+      required: false
+
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que deveria acontecer
+    validations:
+      required: true
+
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu
+    validations:
+      required: true
+
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Abrir o catálogo
+        2. Clicar em...
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        ⚠️ Não cole chaves, senhas ou o conteúdo de arquivos `.env` aqui. Issues de repositório público são visíveis para todos.
